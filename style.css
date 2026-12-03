@@ -1,0 +1,131 @@
+:root{--p:#7C4DFF;--p2:#4B1FA8;--lav:#CBB8FF;--bb:#A9D6FF;--ink:#F4EEFF;--mut:#B9A9E8;--glass:rgba(38,18,88,.58);--line:rgba(190,170,255,.28)}
+ *{box-sizing:border-box;margin:0;padding:0}
+ body{font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;color:var(--ink);background:#07031a;min-height:100vh;overflow-x:hidden}
+ #galaxy{position:fixed;inset:0;z-index:-2}
+       .neb{position:fixed;inset:-10%;z-index:-1;background:radial-gradient(ellipse at 20% 20%,#5b2bc066,transparent 55%),radial-gradient(ellipse at 80% 30%,#4aa3ff44,transparent 55%),radial-gradient(ellipse at 50% 95%,#a88bff44,transparent 60%);animation:drift 22s ease-in-out infinite alternate}
+    @keyframes drift{to{transform:scale(1.15) rotate(4deg)}}
+   @keyframes flo{50%{transform:translateY(-18px)}}
+ @keyframes glow{50%{text-shadow:0 0 30px #a98bff,0 0 60px #6bb8ff}}
+    button{font:inherit;cursor:pointer;border:0;color:inherit}
+     input,textarea{font:inherit;width:100%;padding:13px 15px;border:1.5px solid var(--line);border-radius:14px;background:#12063a99;color:var(--ink);outline:0}
+       input:focus,textarea:focus{border-color:var(--bb);box-shadow:0 0 0 3px #a9d6ff33}
+                                        ::placeholder{color:#a898d8}
+                                        .btn{background:linear-gradient(135deg,#8f5bff,#5b8cff);color:#fff;padding:12px 22px;border-radius:14px;font-weight:700;box-shadow:0 6px 24px #7c4dff66;transition:.2s}
+                                        .btn:hover{transform:translateY(-2px);filter:brightness(1.1)}
+                                        .btn.alt{background:transparent;border:1.5px solid var(--lav);box-shadow:none}
+                                        .auth{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:18px;position:relative;overflow:hidden}
+                                        .orb{position:absolute;border-radius:50%;animation:flo 7s ease-in-out infinite}
+                                        .o1{width:260px;height:260px;top:6%;right:8%;background:radial-gradient(circle at 30% 30%,#d8c8ff,#7c4dff 55%,#2a0f6b);box-shadow:0 0 80px #7c4dff99}
+                                        .o2{width:150px;height:150px;bottom:8%;left:10%;background:radial-gradient(circle at 30% 30%,#e5f3ff,#6bb8ff 55%,#2457a8);box-shadow:0 0 60px #6bb8ff88;animation-delay:-3s}
+                                        .o3{width:70px;height:70px;top:60%;right:25%;background:radial-gradient(circle at 30% 30%,#fff,#b79bff 60%,#5b2bc0);animation-delay:-5s}
+                                        .box{position:relative;background:var(--glass);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:28px;padding:32px 28px;width:100%;max-width:410px;box-shadow:0 20px 80px #000a}
+                                        .box h1{font-size:38px;text-align:center;background:linear-gradient(90deg,#d6c6ff,#a9d6ff,#b79bff);-webkit-background-clip:text;background-clip:text;color:transparent;animation:glow 4s infinite}
+                                        .box .s{text-align:center;color:var(--mut);margin:6px 0 18px;font-size:14px}
+                                        .box input{margin-bottom:11px}.box .btn{width:100%;margin-top:4px}
+                                        .lnk{color:var(--bb);cursor:pointer;font-size:14px;display:block;text-align:center;margin-top:12px}
+                                        .err{color:#ff9bb8;font-size:13px;min-height:18px}.ok{color:#8fffd0}
+                                        .lang{position:absolute;top:16px;left:16px}
+                                        header{position:sticky;top:0;z-index:5;background:#0a0424cc;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:10px 14px;display:flex;align-items:center;gap:10px}
+                                        header b{font-size:21px;background:linear-gradient(90deg,#d6c6ff,#a9d6ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+                                        nav{display:flex;gap:6px;overflow-x:auto;flex:1;scrollbar-width:none}
+                                        nav button{background:#ffffff12;padding:8px 15px;border-radius:20px;white-space:nowrap;font-weight:700;color:var(--lav)}
+                                        nav button.on{background:linear-gradient(135deg,#8f5bff,#5b8cff);color:#fff}
+                                        .chip{background:#ffffff12;border:1.5px solid var(--line);padding:8px 14px;border-radius:20px;font-weight:700;font-size:14px;color:var(--lav)}
+                                        .chip.on{background:var(--p);color:#fff;border-color:var(--p)}
+                                        main{max-width:1150px;margin:0 auto;padding:18px 14px 70px}
+                                        h2{margin:22px 0 12px;color:var(--lav);font-size:22px}
+                                        .hero{position:relative;border-radius:30px;padding:46px 24px;margin-bottom:10px;overflow:hidden;background:linear-gradient(135deg,#5b2bc0cc,#3b6fd9aa);border:1px solid var(--line);box-shadow:0 20px 70px #5b2bc055}
+                                        .hero:after{content:"";position:absolute;width:300px;height:300px;border-radius:50%;left:-60px;bottom:-120px;background:radial-gradient(circle at 30% 30%,#e5f3ff,#6bb8ff 50%,transparent 70%);opacity:.5;animation:flo 8s infinite}
+                                        .hero h1{font-size:34px;margin-bottom:10px;animation:glow 4s infinite}.hero p{margin-bottom:18px;max-width:520px;color:#ece4ff}
+                                        .hero .btn{background:#fff;color:#4b1fa8}
+                                        .row{display:flex;gap:8px;margin:10px 0}.row.wrap{flex-wrap:wrap}
+                                        .chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+                                        .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:15px}
+                                        .card{background:var(--glass);border:1px solid var(--line);border-radius:18px;overflow:hidden;position:relative;cursor:pointer;transition:.25s;backdrop-filter:blur(8px)}
+                                        .card:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 14px 40px #7c4dff77}
+                                        .card .im{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:#2a1070}
+                                        .card.mv .im{aspect-ratio:2/3}.card.ac .im{aspect-ratio:4/3}
+                                        .card .t{padding:10px}.card .t b{font-size:13px;display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+                                        .card .t span{font-size:12px;color:var(--mut);display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+                                        .fav{position:absolute;top:8px;inset-inline-start:8px;background:#0a0424cc;padding:5px 10px;border-radius:14px;font-size:12px;font-weight:700}
+                                        .fav.on{background:var(--p)}
+                                        .play{position:absolute;bottom:62px;inset-inline-end:8px;background:var(--p);padding:6px 13px;border-radius:20px;font-size:12px;font-weight:700;box-shadow:0 4px 14px #7c4dffaa}
+                                        .msg{text-align:center;color:var(--mut);padding:26px}
+                                        .moods{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px}
+                                        .mood{border-radius:18px;overflow:hidden;cursor:pointer;position:relative;border:2px solid transparent;transition:.2s}
+                                        .mood img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+                                        .mood b{position:absolute;bottom:0;inset-inline:0;padding:20px 8px 8px;text-align:center;background:linear-gradient(transparent,#0a0424ee)}
+                                        .mood.on{border-color:var(--bb);box-shadow:0 0 30px #a9d6ff77}.mood:hover{transform:scale(1.04)}
+                                        .avs{display:flex;gap:12px;overflow-x:auto;padding:6px 2px;scrollbar-width:none}
+                                        .av{flex:0 0 auto;width:76px;text-align:center;cursor:pointer;font-size:12px}.av img{width:68px;height:68px;border-radius:50%;border:2px solid var(--line);display:block;margin:0 auto 4px}
+                                        .modal{position:fixed;inset:0;background:#05021acc;backdrop-filter:blur(6px);z-index:20;display:flex;align-items:center;justify-content:center;padding:14px}
+                                        .mbox{background:#1a0b4af2;border:1px solid var(--line);border-radius:24px;padding:22px;max-width:600px;width:100%;max-height:92vh;overflow:auto;position:relative}
+                                        .x{position:absolute;top:10px;inset-inline-end:12px;background:#ffffff18;border-radius:50%;width:34px;height:34px;font-weight:700}
+                                        .mbox h3{color:var(--bb);margin:6px 36px 12px 0}
+                                        .mv-d{display:flex;gap:16px;flex-wrap:wrap}.mv-d img{width:150px;border-radius:14px;box-shadow:0 10px 30px #000a}.mv-d div{flex:1;min-width:190px;line-height:1.9}
+                                        .tag{display:inline-block;background:#ffffff18;padding:3px 12px;border-radius:12px;font-size:13px;margin:0 0 8px 6px}
+                                        .chat{background:var(--glass);border:1px solid var(--line);border-radius:22px;padding:14px;height:62vh;display:flex;flex-direction:column}
+                                        .log{flex:1;overflow:auto;display:flex;flex-direction:column;gap:9px;padding:4px}
+                                        .b{padding:10px 15px;border-radius:18px;max-width:86%;line-height:1.8;font-size:14px;white-space:pre-wrap}
+                                        .b.me{background:linear-gradient(135deg,#8f5bff,#5b8cff);align-self:flex-start}.b.ai{background:#ffffff16;align-self:flex-end}
+                                        .b button{margin:6px 0 0 6px;background:#fff;color:#4b1fa8;padding:6px 13px;border-radius:14px;font-weight:700}
+                                        .breath{width:150px;height:150px;border-radius:50%;background:radial-gradient(#d8f0ff,#7c4dff);margin:24px auto;transition:transform 4s ease-in-out;display:flex;align-items:center;justify-content:center;font-weight:700;box-shadow:0 0 60px #7c4dff}
+                                        canvas.dr{width:100%;background:#fff;border-radius:14px;touch-action:none}
+                                        .big{font-size:44px;text-align:center;color:var(--bb);font-weight:700;margin:14px 0}
+                                        .ent{background:#ffffff12;padding:10px;border-radius:12px;margin-top:8px;font-size:14px}
+                                        .mem,.ttt{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;direction:ltr}.ttt{grid-template-columns:repeat(3,1fr);max-width:300px;margin:0 auto 12px}
+                                        .mem button,.ttt button{aspect-ratio:1;border-radius:14px;background:#ffffff18;font-size:26px;font-weight:700}.mem .up{background:var(--p)}
+                                        .rx{width:100%;height:170px;border-radius:20px;background:#ffffff18;font-size:22px;font-weight:700}.rx.wait{background:#a8263f}.rx.go{background:#1f9d6a}
+                                        @media(max-width:600px){.hero h1{font-size:26px}.grid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}.o1{width:170px;height:170px}}
+
+                                        /* ===== شكل جديد لتسجيل الدخول والاسم ===== */
+                                        .brand{font-family:"Cinzel Decorative",Georgia,serif;font-weight:700;text-transform:uppercase;direction:ltr;unicode-bidi:isolate;background:linear-gradient(180deg,#fff,#d6c8ff 55%,#9fb0ff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 14px #8f7bff88)}
+                                        .brand .o1{letter-spacing:-.34em}
+                                        header .brand{font-size:22px}
+                                        .aur{position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 100%,#2b4dff99,transparent 60%),radial-gradient(ellipse at 80% 40%,#3fa8ff55,transparent 55%),repeating-linear-gradient(100deg,transparent 0 60px,#6bb8ff14 70px,transparent 110px);animation:drift 18s ease-in-out infinite alternate}
+                                        .lgc{position:fixed;top:16px;inset-inline-end:16px;z-index:6;width:44px;height:44px;border-radius:50%;background:#12125a99;border:1.5px solid #6f7bff66;font-weight:700;color:#cbb8ff;backdrop-filter:blur(8px)}
+                                        .auth{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:18px}
+                                        .acard{width:100%;max-width:400px;padding:34px 28px 28px;border-radius:28px;border:2px solid transparent;background:linear-gradient(180deg,#0b0a3b,#17106c) padding-box,linear-gradient(180deg,#8fb0ff,#2b2fb8 45%,#6a4ae0) border-box;box-shadow:0 0 60px #3b4dff55,0 24px 80px #000a}
+                                        .acard .brand{font-size:44px;text-align:center;margin-bottom:10px;line-height:1.2}
+                                        .tg{text-align:center;color:#d6c8ff;font-size:15px;margin-bottom:22px}
+                                        .tabs{display:flex;background:#08072e;border-radius:18px;padding:5px;gap:4px;margin-bottom:18px;border:1px solid #3a3aa066}
+                                        .tabs button{flex:1;padding:13px 6px;border-radius:14px;background:transparent;color:#e7defc;font-weight:700;font-size:15px}
+                                        .tabs button.on{background:linear-gradient(100deg,#2f2ad6,#cbb8ff);color:#fff;box-shadow:0 4px 18px #5b4dff88}
+                                        .acard input{background:#10104f;border:1.5px solid #4b4fb066;border-radius:16px;margin-bottom:12px;padding:15px 16px;color:#fff}
+                                        .acard input:-webkit-autofill{-webkit-text-fill-color:#fff;box-shadow:0 0 0 60px #10104f inset;caret-color:#fff}
+                                        .gp{display:flex;gap:8px;margin-bottom:12px}
+                                        .gp button{flex:1;padding:13px;border-radius:16px;background:#10104f;border:1.5px solid #4b4fb066;font-weight:700;color:#d6c8ff}
+                                        .gp button.on{background:linear-gradient(100deg,#2f2ad6,#cbb8ff);color:#fff;border-color:transparent}
+                                        .pbtn{width:100%;padding:15px;border-radius:16px;font-weight:700;font-size:16px;color:#1a1060;background:linear-gradient(180deg,#f6f1ff,#d9cdfb);box-shadow:0 6px 24px #7c6bff66;margin-top:4px}
+                                        .pbtn:hover{filter:brightness(1.05)}
+                                        .acard .lnk{color:#d6c8ff}
+                                        .acard .err{min-height:20px}
+                                        /* ===== مكونات جديدة ===== */
+                                        .mood img{aspect-ratio:4/5}
+                                        .newb{position:absolute;top:8px;inset-inline-end:8px;background:linear-gradient(100deg,#ff5b9b,#7c4dff);color:#fff;font-size:11px;font-weight:700;padding:3px 10px;border-radius:12px;z-index:2}
+                                        .av img{object-fit:cover;background:#2a1070}
+                                        .simon,.wk{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:10px}
+                                        .simon button{aspect-ratio:1.6;border-radius:18px;transition:filter .15s}
+                                        .wk{grid-template-columns:repeat(3,1fr)}.wk button{aspect-ratio:1;border-radius:16px;background:#ffffff14}.wk .hit{background:linear-gradient(135deg,#ff5b9b,#7c4dff);box-shadow:0 0 24px #ff5b9baa}
+                                        .opt{display:block;width:100%;text-align:start;padding:12px 14px;margin-top:8px;border-radius:14px;background:#ffffff14;font-weight:600}
+                                        .opt:hover{background:#7c4dff55}.opt.good{background:#1f9d6a}.opt.bad{background:#a8263f}
+                                        .mbox p{white-space:pre-line}
+                                        /* MOODIFY LOGO FIX */
+                                        .brand .logo-m,
+                                        .brand .logo-o1,
+                                        .brand .logo-o2 {
+                                            position: static !important;
+                                            display: inline !important;
+                                            width: auto !important;
+                                            height: auto !important;
+                                            background: none !important;
+                                            box-shadow: none !important;
+                                            border-radius: 0 !important;
+                                            animation: none !important;
+                                            filter: none !important;
+                                         }
+
+                                        .brand .logo-o1,
+    .brand .logo-o2 {
+                                            letter-spacing: -0.08em;
+     }
